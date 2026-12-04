@@ -1,0 +1,13 @@
+OK: 5.5 kg = 55 puntos
+OK: 10 kg = 120 puntos
+OK: mínimo 1 punto
+OK: Prototype copia un borrador
+OK: Composite suma 12.5 kg
+OK: Bridge texto
+OK: Bridge CSV
+OK: Proxy reutiliza lectura
+OK: Facade envía puntos calculados
+OK: Observer notifica cambio exitoso
+OK: Proxy se invalida tras cambio
+OK: validación impide persistir peso negativo
+Pruebas de lógica finalizadas. Integración PostgreSQL pendiente.
